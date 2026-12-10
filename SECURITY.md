@@ -1,5 +1,7 @@
 # Security Notes
 
+> gold on black. sting once.
+
 CK42X Ops Key is intentionally shaped as a review-gated launcher set. It is not a stealth automation payload.
 
 ## Hard rules

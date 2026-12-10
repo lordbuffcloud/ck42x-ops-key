@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# ck42x-ops: safe local llm shell operations harness
+# gold on black. sting once.
+
 <#
 .SYNOPSIS
   CK42X Ops Key: safe local LLM-assisted shell operations harness.

@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# new-private-deepseek-payload: generate private badusb payload
+# gold on black. sting once.
+
 <#
 .SYNOPSIS
   Generate a PRIVATE Flipper BadUSB payload with an embedded DeepSeek API key.
