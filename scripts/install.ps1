@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# install: install ck42x-ops-key launcher path
+# gold on black. sting once.
+
 <#
 .SYNOPSIS
   Install or refresh CK42X Ops Key into %USERPROFILE%\ck42x-ops-key.

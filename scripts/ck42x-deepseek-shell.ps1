@@ -1,3 +1,7 @@
+# ⬡ CK42X · ck42x.com
+# ck42x-deepseek-shell: deepseek shell agent prompt runner
+# gold on black. sting once.
+
 <#
 .SYNOPSIS
   CK42X DeepSeek Shell Agent: quick preset prompts for a reviewed shell plan.

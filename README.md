@@ -1,5 +1,7 @@
 # CK42X Ops Key
 
+> gold on black. sting once.
+
 Safe Flipper Zero / Rubber Ducky launchers for local LLM-assisted shell operations.
 
 This repo contains two related launch styles:
